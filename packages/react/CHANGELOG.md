@@ -1,5 +1,11 @@
 # @brifl/react
 
+## 0.2.1
+
+### Patch Changes
+
+- 7ec39eb: `OtpInput` now names its first box when you use `aria-label` or `aria-labelledby`. Before, screen readers only got a name from a `FieldLabel`.
+
 ## 0.2.0
 
 ### Minor Changes
