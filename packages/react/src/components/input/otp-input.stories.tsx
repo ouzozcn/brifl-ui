@@ -8,13 +8,16 @@ const meta = {
   title: "Components/OTP Input",
   component: OtpInput,
   decorators: [
-    (Story) => (
-      <Field name="code">
-        <FieldLabel>Code</FieldLabel>
+    (Story, { parameters }) =>
+      parameters.withoutField ? (
         <Story />
-        <FieldDescription>We sent it to your e-mail address.</FieldDescription>
-      </Field>
-    ),
+      ) : (
+        <Field name="code">
+          <FieldLabel>Code</FieldLabel>
+          <Story />
+          <FieldDescription>We sent it to your e-mail address.</FieldDescription>
+        </Field>
+      ),
   ],
 } satisfies Meta<typeof OtpInput>;
 
@@ -60,3 +63,20 @@ export const Invalid: Story = {
 };
 
 export const Disabled: Story = { args: { disabled: true, defaultValue: "123" } };
+
+export const WithoutVisibleLabel: Story = {
+  parameters: { withoutField: true },
+  render: () => (
+    <div className="flex flex-col gap-4">
+      <OtpInput aria-label="Code from the app" />
+      <h2 id="code-from-e-mail">Code from the e-mail</h2>
+      <OtpInput aria-labelledby="code-from-e-mail" />
+    </div>
+  ),
+  play: async ({ canvas }) => {
+    for (const name of ["Code from the app", "Code from the e-mail"]) {
+      await expect(canvas.getByRole("group", { name })).toBeVisible();
+      await expect(canvas.getByRole("textbox", { name })).toBeVisible();
+    }
+  },
+};

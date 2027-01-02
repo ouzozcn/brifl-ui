@@ -130,4 +130,4 @@ Nobody edits version numbers by hand.
    pnpm release
    ```
 
-Publishing needs an npm account in the `brifl` organization, with two-factor authentication. Run `npm login` first.
+Publishing needs an npm account in the `brifl` organization, with two-factor authentication. Run `npm login` first, because a sign-in only lasts about two hours.
