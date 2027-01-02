@@ -13,6 +13,7 @@ npm install @brifl/react @phosphor-icons/react
 | `@brifl/react` | Components, Tailwind theme and a ready-made stylesheet |
 
 The website with live examples of every component is in `apps/website`.
+Its changelog page follows the changelog of the package and the changesets by itself.
 
 ## Develop
 

@@ -6,6 +6,7 @@ import { Layout } from "./layout/layout";
 import { allExamples, getPreview, getPreviewPath } from "./lib/examples";
 import { components } from "./lib/pages";
 import { AiPage } from "./pages/ai";
+import { ChangelogPage } from "./pages/changelog";
 import { ColorPage } from "./pages/color";
 import { ComponentPage } from "./pages/component";
 import { GalleryPage } from "./pages/gallery";
@@ -33,6 +34,7 @@ export function App() {
             <Route path="theming" element={<ThemingPage />} />
             <Route path="ai" element={<AiPage />} />
             <Route path="tech-stack" element={<TechStackPage />} />
+            <Route path="changelog" element={<ChangelogPage />} />
             <Route path="color" element={<ColorPage />} />
             <Route path="typography" element={<TypographyPage />} />
             <Route path="icons" element={<IconsPage />} />

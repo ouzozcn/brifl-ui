@@ -69,6 +69,11 @@ export const guides: PlainPage[] = [
     title: "Tech stack",
     description: "The tools that brifl UI is made with, and what each one does.",
   },
+  {
+    slug: "changelog",
+    title: "Changelog",
+    description: "What is new in each version of brifl UI, and what to change in your code when you update.",
+  },
 ];
 
 export const foundations: PlainPage[] = [

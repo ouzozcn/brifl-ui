@@ -93,7 +93,7 @@ export function Layout() {
       <main ref={main} id="main" tabIndex={-1} className="flex flex-1 flex-col outline-none">
         <Outlet />
       </main>
-      <Footer links={links} />
+      <Footer links={[...links, { to: "/changelog", title: "Changelog" }]} />
     </div>
   );
 }

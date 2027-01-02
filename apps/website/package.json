@@ -31,6 +31,7 @@
     "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
     "@vitejs/plugin-react": "6.4.0",
+    "marked": "18.4.5",
     "playwright": "1.66.1",
     "react-docgen": "^8.0.0",
     "shiki": "4.8.2",
