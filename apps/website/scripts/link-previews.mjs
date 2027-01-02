@@ -65,6 +65,7 @@ const guides = {
   installation: "article [role=tablist] >> xpath=..",
   theming: "article figure",
   ai: "article :text('npx skills add') >> xpath=ancestor::div[1]",
+  "tech-stack": "article ul",
   color: "article section ul",
   typography: "article h2 + *",
   icons: "article ul",

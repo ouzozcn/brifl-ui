@@ -58,6 +58,18 @@ export function startScrollEffects(root: HTMLElement) {
       });
     }
 
+    // The layers land on top of each other, the lowest one first.
+    for (const stack of select("stack")) {
+      gsap.from(stack.children, {
+        y: -120,
+        rotation: (index: number) => (index % 2 ? 5 : -5),
+        opacity: 0,
+        ease: "power2.out",
+        stagger: { each: 0.15, from: "end" },
+        scrollTrigger: { trigger: stack, start: "top bottom", end: until("center 55%"), scrub },
+      });
+    }
+
     for (const crowd of select("crowd")) {
       gsap.from(crowd.children, {
         x: () => innerWidth * 0.6,

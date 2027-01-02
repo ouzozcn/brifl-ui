@@ -96,8 +96,9 @@ const guideBlocks: Record<string, string[]> = {
   ],
 };
 
-// The page about AI assistants is for people.
-const guidePages = [...guides, ...foundations].filter(({ slug }) => slug !== "ai");
+/** Pages for people, which have no Markdown version. */
+const peoplePages = ["ai", "tech-stack"];
+const guidePages = [...guides, ...foundations].filter(({ slug }) => !peoplePages.includes(slug));
 
 /** Without what only works on the website, such as "Select a color to copy it." */
 const getSummary = ({ description }: PlainPage) => description.replace(/ Select an? [^.]*\.$/, "");

@@ -64,6 +64,11 @@ export const guides: PlainPage[] = [
     title: "AI assistants",
     description: "Help Claude, Codex, Gemini and other assistants design and build with brifl UI.",
   },
+  {
+    slug: "tech-stack",
+    title: "Tech stack",
+    description: "The tools that brifl UI is made with, and what each one does.",
+  },
 ];
 
 export const foundations: PlainPage[] = [

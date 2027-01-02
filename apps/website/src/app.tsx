@@ -14,6 +14,7 @@ import { IconsPage } from "./pages/icons";
 import { InstallationPage } from "./pages/installation";
 import { NotFoundPage } from "./pages/not-found";
 import { PreviewPage } from "./pages/preview";
+import { TechStackPage } from "./pages/tech-stack";
 import { ThemingPage } from "./pages/theming";
 import { TypographyPage } from "./pages/typography";
 
@@ -31,6 +32,7 @@ export function App() {
             <Route path="installation" element={<InstallationPage />} />
             <Route path="theming" element={<ThemingPage />} />
             <Route path="ai" element={<AiPage />} />
+            <Route path="tech-stack" element={<TechStackPage />} />
             <Route path="color" element={<ColorPage />} />
             <Route path="typography" element={<TypographyPage />} />
             <Route path="icons" element={<IconsPage />} />
