@@ -26,3 +26,10 @@ declare module "virtual:phosphor-icons/*" {
   const drawings: string[];
   export default drawings;
 }
+
+declare module "virtual:changelog" {
+  /** The newest first. Changes that are merged but not released have no `version`. */
+  export const versions: { version?: string; changes: { isFix: boolean; html: string }[] }[];
+  /** The same as Markdown, with a heading for each version. */
+  export const markdown: string;
+}

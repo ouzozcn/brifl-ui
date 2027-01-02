@@ -88,6 +88,41 @@
   }
 }
 
+/* The text of a change, which is Markdown in the changelog. */
+@layer components {
+  .changelog-entry {
+    @apply mb-8 max-w-2xl space-y-3 leading-relaxed text-pretty text-quiet;
+
+    ul {
+      @apply list-disc space-y-1.5 pl-5 marker:text-quiet/60;
+    }
+
+    ol {
+      @apply list-decimal space-y-1.5 pl-5;
+    }
+
+    strong {
+      @apply font-medium text-ink;
+    }
+
+    a {
+      @apply focusable rounded-xs text-ink underline decoration-quiet/50 underline-offset-4 hover:decoration-brand;
+    }
+
+    code {
+      @apply rounded-md bg-panel px-1.5 py-0.5 font-mono text-[0.875em] [overflow-wrap:anywhere] text-ink;
+    }
+
+    pre {
+      @apply overflow-auto rounded-xl border border-line bg-panel p-4 text-[0.8125rem];
+    }
+
+    pre code {
+      @apply bg-transparent p-0 text-[1em] [overflow-wrap:normal];
+    }
+  }
+}
+
 @utility canvas {
   @apply bg-background font-brifl text-foreground;
 }

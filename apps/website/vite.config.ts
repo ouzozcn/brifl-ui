@@ -6,6 +6,7 @@ import { defineConfig } from "vite";
 import { viteSingleFile } from "vite-plugin-singlefile";
 
 import { builtPages } from "./plugins/built-pages";
+import { changelogEntries } from "./plugins/changelog";
 import { exampleCode } from "./plugins/example-code";
 import { componentProps } from "./plugins/component-props";
 import { phosphorIcons } from "./plugins/phosphor-icons";
@@ -17,6 +18,7 @@ const summary =
 export default defineConfig(async ({ mode }) => ({
   plugins: [
     builtPages(),
+    changelogEntries(),
     exampleCode(),
     componentProps(),
     phosphorIcons(),
