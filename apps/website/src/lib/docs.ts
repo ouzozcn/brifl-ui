@@ -1,4 +1,6 @@
 // The documentation as Markdown files. Only the build uses this, so that visitors do not download it.
+import { markdown as changelog } from "virtual:changelog";
+
 import skill from "../../../../skills/build-ui-with-brifl/SKILL.md?raw";
 // oxlint-disable-next-line import/default -- the snippet has no default export
 import darkHtml from "../snippets/dark.html?example-code";
@@ -69,6 +71,7 @@ const guideBlocks: Record<string, string[]> = {
       ),
     ]),
   ],
+  changelog: [changelog],
   color: palette.flatMap(({ title, description, colors }) => [
     `## ${title}`,
     description,
