@@ -6,6 +6,7 @@
     "dev": "vite",
     "build": "vite build && vite build --ssr src/entry-server.tsx --outDir dist-server && node scripts/prerender.mjs",
     "build:images": "node scripts/link-previews.mjs",
+    "build:readme": "node scripts/readme-images.mjs",
     "build:docs": "vite build --mode package --ssr src/entry-docs.ts --outDir dist-docs && node scripts/package-docs.mjs",
     "build:preview": "vite build --mode preview",
     "preview": "vite preview",
