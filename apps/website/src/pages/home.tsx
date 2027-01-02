@@ -38,6 +38,7 @@ import { useScrollEffect } from "../lib/scroll-effects";
 import { ComponentList } from "./component-list";
 import { Contribute, heading } from "./contribute";
 import { Showcase } from "./showcase";
+import { Stack } from "./stack";
 
 const select = generalComponents.find(({ slug }) => slug === "select")!;
 const SelectDemo = getPreview(select, "demo");
@@ -175,6 +176,8 @@ export function HomePage() {
             <IconSampler />
           </Feature>
         </div>
+
+        <Stack />
 
         <Contribute />
       </div>
