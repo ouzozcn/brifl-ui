@@ -2,7 +2,7 @@ import type { ReactNode } from "react";
 import { Link } from "react-router";
 
 import { repositoryUrl } from "../lib/site";
-import { BaseUiMark, ClaudeMark, O10nLogo, ReactMark, TailwindMark } from "./credit-logos";
+import { BaseUiMark, ClaudeMark, O10nLogo, ReactMark, TailwindMark, TypeScriptMark } from "./credit-logos";
 import { Logo } from "./logo";
 
 /** Tells the other website that the visitor came from the footer of this one. */
@@ -49,8 +49,9 @@ export function Footer({ links }: { links: { to: string; title: string }[] }) {
         <p className="leading-7 text-balance">
           Designed by <Credit href="https://o10n.design" logo={<O10nLogo />} />, developed by{" "}
           <Credit href="https://claude.com" name="Claude" logo={<ClaudeMark />} /> with{" "}
-          <Credit href="https://base-ui.com" name="Base UI" logo={<BaseUiMark />} /> and{" "}
-          <Credit href="https://tailwindcss.com" name="Tailwind CSS" logo={<TailwindMark />} /> for{" "}
+          <Credit href="https://base-ui.com" name="Base UI" logo={<BaseUiMark />} />,{" "}
+          <Credit href="https://tailwindcss.com" name="Tailwind CSS" logo={<TailwindMark />} /> and{" "}
+          <Credit href="https://www.typescriptlang.org" name="TypeScript" logo={<TypeScriptMark />} /> for{" "}
           <Credit href="https://react.dev" name="React" logo={<ReactMark />} />.
         </p>
         <Link to="/" aria-label="brifl UI, home" className="group/logo focusable rounded-sm">
