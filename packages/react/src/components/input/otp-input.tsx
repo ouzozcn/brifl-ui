@@ -2,7 +2,7 @@
 
 import { OTPField } from "@base-ui/react/otp-field";
 import { cn } from "cn";
-import { Fragment, type ReactElement } from "react";
+import { Fragment, type ReactElement, useId } from "react";
 
 import { fieldBox } from "../../lib/styles";
 import type { WithClassName } from "../../lib/types";
@@ -24,10 +24,22 @@ export function OtpInput({
   groupSize,
   getSlotLabel = (position, count) => `Character ${position} of ${count}`,
   className,
+  "aria-label": label,
+  "aria-labelledby": labelledBy,
   ...props
 }: OtpInputProps): ReactElement {
+  const labelId = useId();
   return (
-    <OTPField.Root data-slot="otp-input" length={length} {...props} className={cn("flex w-fit max-w-full gap-2", className)}>
+    <OTPField.Root
+      data-slot="otp-input"
+      length={length}
+      {...props}
+      aria-label={label}
+      aria-labelledby={labelledBy}
+      className={cn("flex w-fit max-w-full gap-2", className)}
+    >
+      {/* Base UI names the first box after a FieldLabel, but ignores its aria-label. */}
+      {label && <span hidden id={labelId}>{label}</span>}
       {Array.from({ length }, (_, index) => (
         <Fragment key={index}>
           {groupSize && index > 0 && index % groupSize === 0 ? (
@@ -36,6 +48,7 @@ export function OtpInput({
           <OTPField.Input
             data-slot="otp-input-slot"
             aria-label={index > 0 ? getSlotLabel(index + 1, length) : undefined}
+            aria-labelledby={index > 0 ? undefined : (labelledBy ?? (label && labelId))}
             className={cn(
               fieldBox,
               "h-12 w-10 min-w-0 shrink text-center font-medium tabular-nums sm:text-base",
