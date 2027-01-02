@@ -1,3 +1,5 @@
+"use client";
+
 import { FileIcon, LockKeyIcon, PuzzlePieceIcon } from "@phosphor-icons/react";
 import { cn } from "cn";
 import type { ComponentProps, ReactElement, ReactNode } from "react";
